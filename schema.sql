@@ -1,6 +1,7 @@
 -- schema.sql
 -- Схема БД для учета заказов (idempotent: CREATE TABLE IF NOT EXISTS, INSERT ... ON CONFLICT DO NOTHING)
 
+
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
 -- order_status
